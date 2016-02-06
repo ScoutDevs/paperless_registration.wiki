@@ -1,0 +1,28 @@
+- General architecture
+	- Technology base
+	- AWS
+- Product strategy
+	- Multi-device
+	- Reporting
+	- Tracking
+	- Social
+	- Interface with National
+- Skills needed
+	- Director - @benreece
+	- Architect - @benreece
+	- Product management
+	- Project management
+	- Back-end development
+	- Front-end development
+	- Graphics design
+	- UI/UX expertise
+	- QA development
+	- Support
+	- Recruiter
+- Recruitment plan
+	- We'll need to show some traction before people will be ready to jump in
+	- For workers
+	- For users
+		- Alpha testers
+		- Beta testers
+		- Regular users
