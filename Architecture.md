@@ -1,0 +1,9 @@
+## REST API
+- Fully restful for data entities
+- Also additional transactions (relationships):
+  - Guardian to grant approval for Scout (with end date)
+  - Unit leader 'signature'
+  - Institutional Head 'signature'
+  - Audit/Reconcile against the BSA National data
+- Reports
+  - Get rechartering/registration status, including remaining actions/next steps
