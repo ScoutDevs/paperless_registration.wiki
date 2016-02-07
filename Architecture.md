@@ -1,5 +1,5 @@
 ## Technologies & Frameworks
-TBD
+Usage for this type of system is expected to be relatively low, and fairly seasonal, so if we can implement a serverless architecture it will likely be much less expensive.
 
 Options:
 * DB
