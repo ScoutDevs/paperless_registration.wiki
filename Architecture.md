@@ -1,3 +1,8 @@
+## Technologies & Frameworks
+TBD
+
+Initial thoughts are Python+Django on AWS, using RDS.
+
 ## REST API
 - Fully restful for data entities
 - Also additional transactions (relationships):
