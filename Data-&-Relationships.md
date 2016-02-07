@@ -12,6 +12,9 @@
 - Role
 - Users
 
+### Other data
+- Data from BSA National
+
 ### Relationships
 - Roles exist within the various levels of the organization
 - Volunteers can fit in anywhere, in a 1:n relationship, and include a Role reference
