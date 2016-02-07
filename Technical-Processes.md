@@ -5,6 +5,8 @@ This page describes & outlines the technical standards and processes (not busine
 TBD
 ### Code Reviews
 TBD
+### Meetings
+TBD
 
 ## Release
 TBD
