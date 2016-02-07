@@ -1,7 +1,13 @@
 ## Technologies & Frameworks
 TBD
 
-Initial thoughts are Python+Django on AWS, using RDS.
+Options:
+* DB
+  * RDS
+  * DynamoDB
+* Application
+  * Python/Django on EC2
+  * Serverless on AWS Lambda
 
 ## REST API
 - Fully restful for data entities
