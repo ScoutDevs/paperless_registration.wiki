@@ -1,4 +1,4 @@
-This page describes & outlines the technical standards and processes (not business processes) that contributors are expected to adhere to.
+This page describes & outlines the technical standards and processes (not business processes) that contributors are expected to adhere to.  Rather than having long and opinionated discussions around the right way to do things, we'll adopt some industry best practices and de facto standards as outlined below.  If you have concerns about any of these, please bring them up for discussion.
 
 ## Development
 ### Code Style Guide & Frameworks
@@ -7,7 +7,8 @@ This page describes & outlines the technical standards and processes (not busine
 * HTML: ???
 
 ### Git & Github
-* Swimlane approach, using 
+* [Swimlane](http://nvie.com/posts/a-successful-git-branching-model/) approach
+* For now @benreece will be the gatekeeper to the primary branches `development` and `master`.  Before assigning a pull request to @benreece for merge, the pull request must be reviewed by at least 1 other developer.
 
 ### Project/Task Management
 * Options:
