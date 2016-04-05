@@ -1,13 +1,7 @@
 ## Technologies & Frameworks
-Usage for this type of system is expected to be relatively low, and fairly seasonal, so if we can implement a serverless architecture it will likely be much less expensive.
+Usage for this type of system is expected to be relatively low, and fairly seasonal, so implementing a serverless architecture will result in a much less expensive solution.
 
-Options:
-* DB
-  * RDS
-  * DynamoDB
-* Application
-  * Python/Django on EC2
-  * Serverless on AWS Lambda
+After some initial testing, going serverless on AWS appears to be feasible, using DynamoDB, API Gateway, Lambda (using Python), and an S3 static web site.
 
 ## REST API
 - Fully restful for data entities
