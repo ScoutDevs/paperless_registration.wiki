@@ -11,8 +11,8 @@ This page describes & outlines the technical standards and processes (not busine
 
 ### Project/Task Management
 * Options:
-** Github tasks?
-** JIRA free?
+  * Github tasks?
+  * Something else?
 
 ### Meetings
 TBD
