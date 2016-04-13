@@ -9,6 +9,7 @@ This page describes & outlines the technical standards and processes (not busine
 ### Git & Github
 * [Swimlane](http://nvie.com/posts/a-successful-git-branching-model/) approach
 * For now @benreece will be the gatekeeper to the primary branches `development` and `master`.  Before assigning a pull request to @benreece for merge, the pull request must be reviewed by at least 1 other developer.
+* All submitted code must have 90+% unit test code coverage to be accepted.
 
 ### Project/Task Management
 * Options:
@@ -16,7 +17,7 @@ This page describes & outlines the technical standards and processes (not busine
   * Something else?
 
 ### Meetings
-TBD
+Weekly meetings, Tuesdays at 8pm.
 
 ## Release
 TBD
